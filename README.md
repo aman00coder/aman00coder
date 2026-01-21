@@ -1,60 +1,15 @@
-# 💫 Hi 👋, I'm Aman Kumar  
-**A passionate Node.js Backend Developer | REST API Specialist | AWS & Docker Enthusiast from India 🇮🇳**
+💫 Hi 👋, I'm Aman Kumar  
+Node.js Backend Developer | REST APIs | AWS | Docker  
 
-📧 Email me 👉 ✉️ **amandaviet2021@gmail.com** for collaboration, backend projects, or job opportunities.
+I build **scalable, secure, and production-ready backend systems** using Node.js, Express.js, MongoDB, and MySQL.  
+Experienced in **multi-panel architectures**, **payment gateway integrations**, and **real-time APIs** with Socket.IO.
 
----
+🌱 Currently learning advanced AWS & system design  
+👯 Open to backend roles, SaaS projects & collaborations  
 
-### 🚀 About Me
-I am a results-driven **Node.js Backend Developer** with strong experience in building **scalable REST APIs**, secure authentication systems, and real-time backend solutions.  
-I enjoy working on **production-ready systems**, clean architecture, and performance-optimized APIs.
+📧 Reach me at: **amandaviet2021@gmail.com**  
+⚡ Fun fact: I love writing backend logic users never see — but rely on daily 🚀
 
----
-
-### 🔭 I’m currently working on:
-- Large-scale **Node.js backend projects**
-- Multi-panel systems (Admin, User, Provider)
-- Payment gateway integrations (PhonePe, Razorpay)
-- Real-time features using **Socket.IO**
-
----
-
-### 🌱 I’m currently learning:
-- Advanced **AWS** (EC2, S3, IAM, Deployment)
-- **Docker** & containerized deployments
-- System design & scalable backend architecture
-
----
-
-### 👯 I’m looking to collaborate on:
-- Backend-heavy web applications
-- SaaS & startup projects
-- API-driven systems & cloud-based apps
-
----
-
-### 🤔 I’m looking for help with:
-- Advanced DevOps practices
-- Scalable microservice architecture
-
----
-
-### 💬 Ask me about:
-- Node.js & Express.js
-- REST API design
-- MongoDB & MySQL
-- AWS deployment
-- Backend project structuring
-
----
-
-### 😄 Pronouns:
-He / Him
-
----
-
-### ⚡ Fun fact:
-I love building backend logic that users never see — but can’t live without 🚀
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=alamimran613&theme=radical&no-frame=false&no-bg=false&margin-w=4)
